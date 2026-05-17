@@ -16,7 +16,7 @@ function TaskList({ tasks, deleteTask }: Props) {
                     }}
                 >
                     {task}
-                    <button onClick={() => deleteTask(index)}>X</button>
+                    <button onClick={() => deleteTask(index)}>DELETE</button>
                 </li>
             ))}
         </ul>

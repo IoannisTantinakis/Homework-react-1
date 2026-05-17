@@ -42,7 +42,7 @@ class App extends Component<{}, AppState> {
 
         return (
             <div style={styles}>
-                <h1>Task Manager</h1>
+                <h1>THIS IS A VERY SIMPLE TASK MANAGER</h1>
                 <TaskForm addTask={this.addTask} />
                 <TaskList tasks={this.state.tasks} deleteTask={this.deleteTask} />
             </div>
